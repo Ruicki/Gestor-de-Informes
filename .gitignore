@@ -1,0 +1,35 @@
+# Dependencias de Node
+node_modules/
+
+# Archivos de entorno y configuraciones locales
+.env
+.env.local
+
+# Archivos compilados del Frontend
+FrontEnd/dist/
+FrontEnd/build/
+
+# Binarios y ejecutables pesados
+*.exe
+APP-Informes.exe
+
+# Archivos de caché
+.npm/
+.yarn/
+.vite/
+
+# Logs y bases de datos locales
+*.log
+npm-debug.log*
+
+# Configuración del IDE / Sistema Operativo
+.vscode/
+.DS_Store
+Thumbs.db
+
+# PDFs generados por el sistema de reportes
+*.pdf
+
+# Archivos temporales o de script innecesarios para Git
+nul
+*.bat
